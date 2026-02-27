@@ -1,2 +1,5 @@
 # Natural-Language-Processing
-Calculating bigram and trigram frequencies to get a glimpse into how Large Language Models function to formulate responses.
+- Objective: Calculating bigram and trigram frequencies to get a glimpse into how Large Language Models function to formulate responses.
+- Dataset: Corpus file containing over 7,500 lines of text data. Entries range from one-word phrases to full on sentences.  
+- Approach: Read in corpus's text data, clean up raw text, generate trigrams, calculate trigram frequencies, and predict endings to example sentences using "model".
+- Key Findings: This straightforward trigram model only achieved a 50% success rate in predicting the endings of the test sentences we provided it. The model seemed to suffer from a lack of context, as it's only concern was the frequency at which certain words or phrases appeared throughout the corpus. If the model were able to understanding the meanings of those words, it would have been able to use logic, as well as the frequency probabilities, to more accurately predict the next word. Most likely need to try a larger, more diverse test set to accurately evaluate model performance. For a more robust LLM, we would need to provide much more text data for it to learn from.
